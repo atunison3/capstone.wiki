@@ -1,1 +1,2 @@
 [Logistic Regression](https://github.com/atunison3/capstone/wiki/Logistic-Regression)
+[One vs Two Sided Hypothesis Test](https://github.com/atunison3/capstone/wiki/One-Sided-Vs-Two-Sided-Hypothesis-Test)
