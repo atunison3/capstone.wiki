@@ -1,0 +1,1 @@
+[Logistic Regression](https://github.com/atunison3/capstone/wiki/Logistic-Regression)
